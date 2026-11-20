@@ -2,7 +2,7 @@
 
 <a name="миграция"></a>
 
-[Как тесты переносили через Rector](https://github.com/ichinya/laratesto/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-Laratesto-0.7.1)
+[Как тесты переносили через Rector](https://github.com/ichinya/laratesto/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-0.7.1)
 
 ## Локальные замеры без покрытия
 
@@ -61,4 +61,4 @@ php vendor/bin/testo run --no-ansi --no-coverage --log-json=../testo.json --log-
 
 <a name="laratesto-090-на-выросшем-наборе"></a>
 
-[Прогоны Laratesto 0.9.0 в CI](https://github.com/ichinya/laratesto/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D0%BE%D0%BD%D1%8B-Laratesto-0.9.0-%D0%B2-CI)
+[Прогоны Laratesto 0.9.0 в CI](https://github.com/ichinya/laratesto/wiki/VS-PHPUnit-0.9.0)

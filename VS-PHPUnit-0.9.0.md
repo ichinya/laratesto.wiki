@@ -37,4 +37,4 @@ Unit и 1 754 из 1 879 сценариев Feature. Остальные 125 сц
 **94,16%** при пороге 70%. Разброс времени шага составил
 50 секунд между проверенными ревизиями.
 
-[Парные замеры с PHPUnit для Laratesto 0.7.1](https://github.com/ichinya/laratesto/wiki/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-PHPUnit-vs-Laratesto-0.7.1-%28PHP-Testo-0.10.45%29).
+[Парные замеры с PHPUnit для Laratesto 0.7.1](https://github.com/ichinya/laratesto/wiki/VS-PHPUnit-0.7.1).
