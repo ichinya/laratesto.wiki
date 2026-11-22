@@ -17,3 +17,4 @@
 - [VS PHPUnit](https://github.com/ichinya/laratesto/wiki/3.-VS-PHPUnit) — сводная таблица.
 - [VS PHPUnit 0.7.1](https://github.com/ichinya/laratesto/wiki/3.-VS-PHPUnit-%E2%80%94-0.7.1) — парные замеры.
 - [VS PHPUnit 0.9.0](https://github.com/ichinya/laratesto/wiki/3.-VS-PHPUnit-%E2%80%94-0.9.0) — сравнение прогонов в GitHub Actions.
+- [VS PHPUnit 0.9.1](https://github.com/ichinya/laratesto/wiki/3.-VS-PHPUnit-%E2%80%94-0.9.1) — локальные замеры с PHPUnit и 0.9.0.
